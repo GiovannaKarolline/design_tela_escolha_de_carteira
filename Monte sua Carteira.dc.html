@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Space Grotesk', sans-serif; }
+</style>
+</helmet>
+
+<!-- Canvas wrapper -->
+<div style="min-width:100%; width:max-content; min-height:100vh; background:#E7E5DF; padding:56px 48px 64px; box-sizing:border-box;">
+
+  <!-- Header row -->
+  <div style="display:flex; align-items:center; gap:12px; margin-bottom:10px;">
+    <svg width="18" height="18" viewBox="0 0 18 18">
+      <rect width="8" height="8" fill="#F0C93A"></rect>
+      <rect x="10" width="8" height="8" fill="#1B3FA0"></rect>
+      <rect y="10" width="8" height="8" fill="#CE3A2F"></rect>
+      <rect x="10" y="10" width="8" height="8" fill="#2F2E38"></rect>
+    </svg>
+    <span style="font-size:10px; font-weight:700; letter-spacing:0.3em; text-transform:uppercase; color:#626172; font-family:'Space Mono',monospace;">Forma DS · Monte sua Carteira · Redesign</span>
+  </div>
+  <div style="font-size:28px; font-weight:700; color:#1D1C25; letter-spacing:-0.02em; margin-bottom:48px;">3 Estados de Interação</div>
+
+  <!-- Three frames -->
+  <div style="display:flex; gap:48px; align-items:flex-start;">
+
+    <!-- ══════════════════════════════════════
+         FRAME 1 — Estado Vazio · 0/10
+    ══════════════════════════════════════ -->
+    <div style="flex:none;">
+      <div style="font-size:10px; font-weight:700; color:#868596; letter-spacing:0.22em; text-transform:uppercase; margin-bottom:14px; font-family:'Space Mono',monospace;">01 — Vazio · 0 / 10</div>
+
+      <div style="width:375px; height:812px; background:#F8F6F1; overflow:hidden; display:flex; flex-direction:column; box-shadow:0 20px 80px rgba(13,13,21,.28);">
+
+        <!-- Status bar -->
+        <div style="height:44px; background:#F8F6F1; display:flex; align-items:flex-end; justify-content:space-between; padding:0 24px 8px; flex:none;">
+          <span style="font-size:13px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace;">9:41</span>
+          <div style="display:flex; gap:5px; align-items:center;">
+            <svg width="17" height="12" viewBox="0 0 17 12" fill="#1D1C25">
+              <rect x="0" y="6" width="3" height="6" rx="0.5"></rect>
+              <rect x="4.5" y="4" width="3" height="8" rx="0.5"></rect>
+              <rect x="9" y="1.5" width="3" height="10.5" rx="0.5"></rect>
+              <rect x="13.5" y="0" width="3" height="12" rx="0.5" opacity="0.25"></rect>
+            </svg>
+            <svg width="16" height="11" viewBox="0 0 16 11" fill="none">
+              <path d="M1 3.5C4 .5 12 .5 15 3.5" stroke="#1D1C25" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M3 6C5.5 3.5 10.5 3.5 13 6" stroke="#1D1C25" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M5.5 8.5C7 7 9 7 10.5 8.5" stroke="#1D1C25" stroke-width="1.5" stroke-linecap="round"></path>
+              <circle cx="8" cy="10.5" r="1" fill="#1D1C25"></circle>
+            </svg>
+            <svg width="25" height="12" viewBox="0 0 25 12" fill="none">
+              <rect x="0.5" y="0.5" width="21" height="11" rx="2.5" stroke="#1D1C25" stroke-opacity="0.35"></rect>
+              <rect x="1.5" y="1.5" width="19" height="9" rx="1.5" fill="#1D1C25"></rect>
+              <path d="M23 4v4a2 2 0 0 0 0-4Z" fill="#1D1C25" opacity="0.4"></path>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Top app bar -->
+        <div style="height:52px; background:#F8F6F1; display:flex; align-items:center; justify-content:space-between; padding:0 8px; flex:none; border-bottom:1px solid #ECEAE6;">
+          <button style="width:44px; height:44px; background:none; border:none; display:flex; align-items:center; justify-content:center; cursor:pointer;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1D1C25" stroke-width="1.5" stroke-linecap="square">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="10,17 5,12 10,7"></polyline>
+            </svg>
+          </button>
+          <span style="font-size:15px; font-weight:600; color:#0D0D15; letter-spacing:-0.01em;">Montar Carteira</span>
+          <button style="width:44px; height:44px; background:none; border:none; display:flex; align-items:center; justify-content:center; cursor:pointer;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#868596">
+              <circle cx="5" cy="12" r="1.75"></circle>
+              <circle cx="12" cy="12" r="1.75"></circle>
+              <circle cx="19" cy="12" r="1.75"></circle>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Scrollable content -->
+        <div style="flex:1; overflow-y:auto;">
+
+          <!-- Page header + progress -->
+          <div style="padding:24px 20px 16px;">
+            <h1 style="font-size:30px; font-weight:700; color:#0D0D15; letter-spacing:-0.025em; line-height:1.08; margin-bottom:6px;">Monte sua<br>carteira</h1>
+            <p style="font-size:14px; color:#626172; line-height:1.5; margin-bottom:20px;">Selecione até 10 ativos para o seu portfólio.</p>
+            <div style="display:flex; align-items:baseline; justify-content:space-between; margin-bottom:8px;">
+              <span style="font-size:10px; font-weight:700; color:#AEADB8; letter-spacing:0.18em; text-transform:uppercase;">Ativos selecionados</span>
+              <div style="display:flex; align-items:baseline; gap:2px;">
+                <span style="font-size:17px; font-weight:700; color:#AEADB8; font-family:'Space Mono',monospace; line-height:1;">0</span>
+                <span style="font-size:12px; color:#D5D4DA; font-family:'Space Mono',monospace;">&nbsp;/ 10</span>
+              </div>
+            </div>
+            <!-- Progress bar -->
+            <div style="height:3px; background:#ECEAE6;">
+              <div style="height:100%; width:0%; background:#1B3FA0;"></div>
+            </div>
+          </div>
+
+          <!-- Suggested portfolios -->
+          <div style="padding:4px 20px 20px;">
+            <div style="font-size:9px; font-weight:700; color:#AEADB8; letter-spacing:0.22em; text-transform:uppercase; margin-bottom:12px;">Carteiras sugeridas</div>
+            <div style="display:flex; gap:10px; overflow-x:auto; padding-bottom:2px; margin:0 -20px; padding-left:20px; padding-right:20px;">
+              <!-- Card Dividendos -->
+              <div style="width:172px; flex:none; background:#0D0D15; display:flex; flex-direction:column; gap:10px; padding:16px; border-top:3px solid #F0C93A;">
+                <span style="font-size:8px; font-weight:700; color:#F0C93A; letter-spacing:0.25em; text-transform:uppercase; font-family:'Space Mono',monospace;">Renda · Dividendos</span>
+                <div style="font-size:15px; font-weight:700; color:#F8F6F1; line-height:1.15;">Carteira<br>Dividendos</div>
+                <div style="font-size:11px; color:#626172; line-height:1.55; flex:1;">Empresas com histórico sólido de proventos recorrentes.</div>
+                <button style="height:32px; padding:0 10px; background:transparent; color:#F8F6F1; border:1px solid #2F2E38; font-family:'Space Grotesk',sans-serif; font-size:11px; font-weight:600; cursor:pointer; text-align:left; letter-spacing:0.02em;">Usar esta carteira</button>
+              </div>
+              <!-- Card Crescimento -->
+              <div style="width:172px; flex:none; background:#1B3FA0; display:flex; flex-direction:column; gap:10px; padding:16px; border-top:3px solid #F0C93A;">
+                <span style="font-size:8px; font-weight:700; color:rgba(200,215,255,.85); letter-spacing:0.25em; text-transform:uppercase; font-family:'Space Mono',monospace;">Arrojada · Tech</span>
+                <div style="font-size:15px; font-weight:700; color:#F8F6F1; line-height:1.15;">Carteira<br>Crescimento</div>
+                <div style="font-size:11px; color:rgba(200,215,255,.6); line-height:1.55; flex:1;">Exposição a empresas com alto potencial de valorização.</div>
+                <button style="height:32px; padding:0 10px; background:transparent; color:#F8F6F1; border:1px solid rgba(255,255,255,.2); font-family:'Space Grotesk',sans-serif; font-size:11px; font-weight:600; cursor:pointer; letter-spacing:0.02em;">Usar esta carteira</button>
+              </div>
+              <!-- Card Internacional (partial hint) -->
+              <div style="width:172px; flex:none; background:#A35A00; display:flex; flex-direction:column; gap:10px; padding:16px; border-top:3px solid #F0C93A;">
+                <span style="font-size:8px; font-weight:700; color:rgba(255,230,160,.8); letter-spacing:0.25em; text-transform:uppercase; font-family:'Space Mono',monospace;">Global · Dólar</span>
+                <div style="font-size:15px; font-weight:700; color:#F8F6F1; line-height:1.15;">Carteira<br>Internacional</div>
+                <div style="font-size:11px; color:rgba(255,230,160,.65); line-height:1.55; flex:1;">BDRs e ETFs globais para diversificação cambial.</div>
+                <button style="height:32px; padding:0 10px; background:transparent; color:#F8F6F1; border:1px solid rgba(255,255,255,.2); font-family:'Space Grotesk',sans-serif; font-size:11px; font-weight:600; cursor:pointer; letter-spacing:0.02em;">Usar esta carteira</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Search -->
+          <div style="padding:0 20px 0;">
+            <div style="height:52px; border:1.5px solid #D5D4DA; background:#fff; display:flex; align-items:center; gap:12px; padding:0 16px;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#AEADB8" stroke-width="1.5" stroke-linecap="square">
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="16.5" y1="16.5" x2="22" y2="22"></line>
+              </svg>
+              <span style="font-size:14px; color:#AEADB8; letter-spacing:0.01em;">Buscar ativo (ex: PETR4)</span>
+            </div>
+          </div>
+
+          <!-- Category header -->
+          <div style="display:flex; align-items:center; justify-content:space-between; padding:16px 20px 10px;">
+            <div style="display:flex; align-items:center; gap:8px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#868596" stroke-width="2" stroke-linecap="square">
+                <polyline points="6,9 12,15 18,9"></polyline>
+              </svg>
+              <span style="font-size:10px; font-weight:700; color:#626172; letter-spacing:0.2em; text-transform:uppercase;">Ações · Blue Chips</span>
+            </div>
+            <span style="font-size:11px; font-weight:700; color:#AEADB8; font-family:'Space Mono',monospace;">32</span>
+          </div>
+          <div style="height:1px; background:#ECEAE6; margin:0 20px;"></div>
+
+          <!-- Asset rows: all unchecked -->
+          <!-- PETR4 -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 20px; height:64px; border-bottom:1px solid #ECEAE6; background:#fff;">
+            <div style="width:22px; height:22px; border:1.5px solid #AEADB8; background:#F8F6F1; flex:none;"></div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">PETR4</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Petrobras Petróleo</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 38,42</div>
+              <div style="font-size:12px; font-weight:700; color:#1A6B42; font-family:'Space Mono',monospace; line-height:1.25;">+1,27%</div>
+            </div>
+          </div>
+          <!-- PETR3 -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 20px; height:64px; border-bottom:1px solid #ECEAE6; background:#fff;">
+            <div style="width:22px; height:22px; border:1.5px solid #AEADB8; background:#F8F6F1; flex:none;"></div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">PETR3</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Petrobras Petróleo</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 40,15</div>
+              <div style="font-size:12px; font-weight:700; color:#1A6B42; font-family:'Space Mono',monospace; line-height:1.25;">+1,10%</div>
+            </div>
+          </div>
+          <!-- VALE3 -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 20px; height:64px; border-bottom:1px solid #ECEAE6; background:#fff;">
+            <div style="width:22px; height:22px; border:1.5px solid #AEADB8; background:#F8F6F1; flex:none;"></div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">VALE3</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Vale S.A.</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 61,80</div>
+              <div style="font-size:12px; font-weight:700; color:#CE3A2F; font-family:'Space Mono',monospace; line-height:1.25;">-0,45%</div>
+            </div>
+          </div>
+          <!-- ITUB4 -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 20px; height:64px; border-bottom:1px solid #ECEAE6; background:#fff;">
+            <div style="width:22px; height:22px; border:1.5px solid #AEADB8; background:#F8F6F1; flex:none;"></div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">ITUB4</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Itaú Unibanco</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 33,27</div>
+              <div style="font-size:12px; font-weight:700; color:#1A6B42; font-family:'Space Mono',monospace; line-height:1.25;">+0,62%</div>
+            </div>
+          </div>
+          <!-- BBDC4 -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 20px; height:64px; border-bottom:1px solid #ECEAE6; background:#fff;">
+            <div style="width:22px; height:22px; border:1.5px solid #AEADB8; background:#F8F6F1; flex:none;"></div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">BBDC4</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Bradesco</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 14,55</div>
+              <div style="font-size:12px; font-weight:700; color:#CE3A2F; font-family:'Space Mono',monospace; line-height:1.25;">-0,88%</div>
+            </div>
+          </div>
+          <!-- BBDC3 -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 20px; height:64px; border-bottom:1px solid #ECEAE6; background:#fff;">
+            <div style="width:22px; height:22px; border:1.5px solid #AEADB8; background:#F8F6F1; flex:none;"></div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">BBDC3</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Bradesco</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 13,90</div>
+              <div style="font-size:12px; font-weight:700; color:#CE3A2F; font-family:'Space Mono',monospace; line-height:1.25;">-0,71%</div>
+            </div>
+          </div>
+          <!-- ABEV3 -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 20px; height:64px; border-bottom:1px solid #ECEAE6; background:#fff;">
+            <div style="width:22px; height:22px; border:1.5px solid #AEADB8; background:#F8F6F1; flex:none;"></div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">ABEV3</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Ambev S.A.</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 12,74</div>
+              <div style="font-size:12px; font-weight:700; color:#1A6B42; font-family:'Space Mono',monospace; line-height:1.25;">+0,31%</div>
+            </div>
+          </div>
+
+        </div>
+        <!-- No bottom bar: state 1 -->
+
+      </div>
+    </div>
+
+
+    <!-- ══════════════════════════════════════
+         FRAME 2 — Seleção parcial · 7/10
+    ══════════════════════════════════════ -->
+    <div style="flex:none;">
+      <div style="font-size:10px; font-weight:700; color:#1B3FA0; letter-spacing:0.22em; text-transform:uppercase; margin-bottom:14px; font-family:'Space Mono',monospace;">02 — Parcial · 7 / 10</div>
+
+      <div style="width:375px; height:812px; background:#F8F6F1; overflow:hidden; display:flex; flex-direction:column; box-shadow:0 20px 80px rgba(13,13,21,.28);">
+
+        <!-- Status bar -->
+        <div style="height:44px; background:#F8F6F1; display:flex; align-items:flex-end; justify-content:space-between; padding:0 24px 8px; flex:none;">
+          <span style="font-size:13px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace;">9:41</span>
+          <div style="display:flex; gap:5px; align-items:center;">
+            <svg width="17" height="12" viewBox="0 0 17 12" fill="#1D1C25">
+              <rect x="0" y="6" width="3" height="6" rx="0.5"></rect>
+              <rect x="4.5" y="4" width="3" height="8" rx="0.5"></rect>
+              <rect x="9" y="1.5" width="3" height="10.5" rx="0.5"></rect>
+              <rect x="13.5" y="0" width="3" height="12" rx="0.5" opacity="0.25"></rect>
+            </svg>
+            <svg width="16" height="11" viewBox="0 0 16 11" fill="none">
+              <path d="M1 3.5C4 .5 12 .5 15 3.5" stroke="#1D1C25" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M3 6C5.5 3.5 10.5 3.5 13 6" stroke="#1D1C25" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M5.5 8.5C7 7 9 7 10.5 8.5" stroke="#1D1C25" stroke-width="1.5" stroke-linecap="round"></path>
+              <circle cx="8" cy="10.5" r="1" fill="#1D1C25"></circle>
+            </svg>
+            <svg width="25" height="12" viewBox="0 0 25 12" fill="none">
+              <rect x="0.5" y="0.5" width="21" height="11" rx="2.5" stroke="#1D1C25" stroke-opacity="0.35"></rect>
+              <rect x="1.5" y="1.5" width="19" height="9" rx="1.5" fill="#1D1C25"></rect>
+              <path d="M23 4v4a2 2 0 0 0 0-4Z" fill="#1D1C25" opacity="0.4"></path>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Top app bar -->
+        <div style="height:52px; background:#F8F6F1; display:flex; align-items:center; justify-content:space-between; padding:0 8px; flex:none; border-bottom:1px solid #ECEAE6;">
+          <button style="width:44px; height:44px; background:none; border:none; display:flex; align-items:center; justify-content:center; cursor:pointer;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1D1C25" stroke-width="1.5" stroke-linecap="square">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="10,17 5,12 10,7"></polyline>
+            </svg>
+          </button>
+          <span style="font-size:15px; font-weight:600; color:#0D0D15; letter-spacing:-0.01em;">Montar Carteira</span>
+          <button style="width:44px; height:44px; background:none; border:none; display:flex; align-items:center; justify-content:center; cursor:pointer;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#868596">
+              <circle cx="5" cy="12" r="1.75"></circle>
+              <circle cx="12" cy="12" r="1.75"></circle>
+              <circle cx="19" cy="12" r="1.75"></circle>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Scrollable content -->
+        <div style="flex:1; overflow-y:auto;">
+
+          <!-- Page header + progress -->
+          <div style="padding:24px 20px 16px;">
+            <h1 style="font-size:30px; font-weight:700; color:#0D0D15; letter-spacing:-0.025em; line-height:1.08; margin-bottom:6px;">Monte sua<br>carteira</h1>
+            <p style="font-size:14px; color:#626172; line-height:1.5; margin-bottom:20px;">Selecione até 10 ativos para o seu portfólio.</p>
+            <div style="display:flex; align-items:baseline; justify-content:space-between; margin-bottom:8px;">
+              <span style="font-size:10px; font-weight:700; color:#868596; letter-spacing:0.18em; text-transform:uppercase;">Ativos selecionados</span>
+              <div style="display:flex; align-items:baseline; gap:2px;">
+                <span style="font-size:17px; font-weight:700; color:#1B3FA0; font-family:'Space Mono',monospace; line-height:1;">7</span>
+                <span style="font-size:12px; color:#AEADB8; font-family:'Space Mono',monospace;">&nbsp;/ 10</span>
+              </div>
+            </div>
+            <!-- Progress bar 70% blue -->
+            <div style="height:3px; background:#ECEAE6;">
+              <div style="height:100%; width:70%; background:#1B3FA0;"></div>
+            </div>
+          </div>
+
+          <!-- Suggested portfolios -->
+          <div style="padding:4px 20px 20px;">
+            <div style="font-size:9px; font-weight:700; color:#AEADB8; letter-spacing:0.22em; text-transform:uppercase; margin-bottom:12px;">Carteiras sugeridas</div>
+            <div style="display:flex; gap:10px; overflow-x:auto; padding-bottom:2px; margin:0 -20px; padding-left:20px; padding-right:20px;">
+              <div style="width:172px; flex:none; background:#0D0D15; display:flex; flex-direction:column; gap:10px; padding:16px; border-top:3px solid #F0C93A;">
+                <span style="font-size:8px; font-weight:700; color:#F0C93A; letter-spacing:0.25em; text-transform:uppercase; font-family:'Space Mono',monospace;">Renda · Dividendos</span>
+                <div style="font-size:15px; font-weight:700; color:#F8F6F1; line-height:1.15;">Carteira<br>Dividendos</div>
+                <div style="font-size:11px; color:#626172; line-height:1.55; flex:1;">Empresas com histórico sólido de proventos recorrentes.</div>
+                <button style="height:32px; padding:0 10px; background:transparent; color:#F8F6F1; border:1px solid #2F2E38; font-family:'Space Grotesk',sans-serif; font-size:11px; font-weight:600; cursor:pointer; text-align:left; letter-spacing:0.02em;">Usar esta carteira</button>
+              </div>
+              <div style="width:172px; flex:none; background:#1B3FA0; display:flex; flex-direction:column; gap:10px; padding:16px; border-top:3px solid #F0C93A;">
+                <span style="font-size:8px; font-weight:700; color:rgba(200,215,255,.85); letter-spacing:0.25em; text-transform:uppercase; font-family:'Space Mono',monospace;">Arrojada · Tech</span>
+                <div style="font-size:15px; font-weight:700; color:#F8F6F1; line-height:1.15;">Carteira<br>Crescimento</div>
+                <div style="font-size:11px; color:rgba(200,215,255,.6); line-height:1.55; flex:1;">Exposição a empresas com alto potencial de valorização.</div>
+                <button style="height:32px; padding:0 10px; background:transparent; color:#F8F6F1; border:1px solid rgba(255,255,255,.2); font-family:'Space Grotesk',sans-serif; font-size:11px; font-weight:600; cursor:pointer; letter-spacing:0.02em;">Usar esta carteira</button>
+              </div>
+              <div style="width:172px; flex:none; background:#A35A00; display:flex; flex-direction:column; gap:10px; padding:16px; border-top:3px solid #F0C93A;">
+                <span style="font-size:8px; font-weight:700; color:rgba(255,230,160,.8); letter-spacing:0.25em; text-transform:uppercase; font-family:'Space Mono',monospace;">Global · Dólar</span>
+                <div style="font-size:15px; font-weight:700; color:#F8F6F1; line-height:1.15;">Carteira<br>Internacional</div>
+                <div style="font-size:11px; color:rgba(255,230,160,.65); line-height:1.55; flex:1;">BDRs e ETFs globais para diversificação cambial.</div>
+                <button style="height:32px; padding:0 10px; background:transparent; color:#F8F6F1; border:1px solid rgba(255,255,255,.2); font-family:'Space Grotesk',sans-serif; font-size:11px; font-weight:600; cursor:pointer; letter-spacing:0.02em;">Usar esta carteira</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Search -->
+          <div style="padding:0 20px 0;">
+            <div style="height:52px; border:1.5px solid #D5D4DA; background:#fff; display:flex; align-items:center; gap:12px; padding:0 16px;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#AEADB8" stroke-width="1.5" stroke-linecap="square">
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="16.5" y1="16.5" x2="22" y2="22"></line>
+              </svg>
+              <span style="font-size:14px; color:#AEADB8; letter-spacing:0.01em;">Buscar ativo (ex: PETR4)</span>
+            </div>
+          </div>
+
+          <!-- Category header -->
+          <div style="display:flex; align-items:center; justify-content:space-between; padding:16px 20px 10px;">
+            <div style="display:flex; align-items:center; gap:8px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#868596" stroke-width="2" stroke-linecap="square">
+                <polyline points="6,9 12,15 18,9"></polyline>
+              </svg>
+              <span style="font-size:10px; font-weight:700; color:#626172; letter-spacing:0.2em; text-transform:uppercase;">Ações · Blue Chips</span>
+            </div>
+            <span style="font-size:11px; font-weight:700; color:#AEADB8; font-family:'Space Mono',monospace;">32</span>
+          </div>
+          <div style="height:1px; background:#ECEAE6; margin:0 20px;"></div>
+
+          <!-- PETR4 — CHECKED -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 17px 0 17px; height:64px; border-bottom:1px solid #ECEAE6; background:#FDFCF5; border-left:3px solid #F0C93A;">
+            <div style="width:22px; height:22px; background:#0D0D15; display:flex; align-items:center; justify-content:center; flex:none;">
+              <svg width="11" height="8" viewBox="0 0 11 8" fill="none">
+                <polyline points="1,4 4,7 10,1" stroke="#F0C93A" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"></polyline>
+              </svg>
+            </div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">PETR4</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Petrobras Petróleo</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 38,42</div>
+              <div style="font-size:12px; font-weight:700; color:#1A6B42; font-family:'Space Mono',monospace; line-height:1.25;">+1,27%</div>
+            </div>
+          </div>
+          <!-- PETR3 — CHECKED -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 17px 0 17px; height:64px; border-bottom:1px solid #ECEAE6; background:#FDFCF5; border-left:3px solid #F0C93A;">
+            <div style="width:22px; height:22px; background:#0D0D15; display:flex; align-items:center; justify-content:center; flex:none;">
+              <svg width="11" height="8" viewBox="0 0 11 8" fill="none">
+                <polyline points="1,4 4,7 10,1" stroke="#F0C93A" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"></polyline>
+              </svg>
+            </div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">PETR3</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Petrobras Petróleo</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 40,15</div>
+              <div style="font-size:12px; font-weight:700; color:#1A6B42; font-family:'Space Mono',monospace; line-height:1.25;">+1,10%</div>
+            </div>
+          </div>
+          <!-- VALE3 — CHECKED -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 17px 0 17px; height:64px; border-bottom:1px solid #ECEAE6; background:#FDFCF5; border-left:3px solid #F0C93A;">
+            <div style="width:22px; height:22px; background:#0D0D15; display:flex; align-items:center; justify-content:center; flex:none;">
+              <svg width="11" height="8" viewBox="0 0 11 8" fill="none">
+                <polyline points="1,4 4,7 10,1" stroke="#F0C93A" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"></polyline>
+              </svg>
+            </div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">VALE3</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Vale S.A.</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 61,80</div>
+              <div style="font-size:12px; font-weight:700; color:#CE3A2F; font-family:'Space Mono',monospace; line-height:1.25;">-0,45%</div>
+            </div>
+          </div>
+          <!-- ITUB4 — CHECKED -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 17px 0 17px; height:64px; border-bottom:1px solid #ECEAE6; background:#FDFCF5; border-left:3px solid #F0C93A;">
+            <div style="width:22px; height:22px; background:#0D0D15; display:flex; align-items:center; justify-content:center; flex:none;">
+              <svg width="11" height="8" viewBox="0 0 11 8" fill="none">
+                <polyline points="1,4 4,7 10,1" stroke="#F0C93A" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"></polyline>
+              </svg>
+            </div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">ITUB4</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Itaú Unibanco</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 33,27</div>
+              <div style="font-size:12px; font-weight:700; color:#1A6B42; font-family:'Space Mono',monospace; line-height:1.25;">+0,62%</div>
+            </div>
+          </div>
+          <!-- BBDC4 — unchecked -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 20px; height:64px; border-bottom:1px solid #ECEAE6; background:#fff;">
+            <div style="width:22px; height:22px; border:1.5px solid #AEADB8; background:#F8F6F1; flex:none;"></div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">BBDC4</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Bradesco</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 14,55</div>
+              <div style="font-size:12px; font-weight:700; color:#CE3A2F; font-family:'Space Mono',monospace; line-height:1.25;">-0,88%</div>
+            </div>
+          </div>
+          <!-- BBDC3 — unchecked -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 20px; height:64px; border-bottom:1px solid #ECEAE6; background:#fff;">
+            <div style="width:22px; height:22px; border:1.5px solid #AEADB8; background:#F8F6F1; flex:none;"></div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">BBDC3</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Bradesco</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 13,90</div>
+              <div style="font-size:12px; font-weight:700; color:#CE3A2F; font-family:'Space Mono',monospace; line-height:1.25;">-0,71%</div>
+            </div>
+          </div>
+          <!-- ABEV3 — unchecked -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 20px; height:64px; border-bottom:1px solid #ECEAE6; background:#fff;">
+            <div style="width:22px; height:22px; border:1.5px solid #AEADB8; background:#F8F6F1; flex:none;"></div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">ABEV3</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Ambev S.A.</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 12,74</div>
+              <div style="font-size:12px; font-weight:700; color:#1A6B42; font-family:'Space Mono',monospace; line-height:1.25;">+0,31%</div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bottom bar: state 2 — 7/10 -->
+        <div style="flex:none; background:#fff; box-shadow:0 -2px 24px rgba(13,13,21,.1);">
+          <div style="display:flex; align-items:center; gap:10px; padding:14px 20px;">
+            <div style="flex:1; min-width:0;">
+              <div style="display:flex; align-items:baseline; gap:4px; margin-bottom:3px;">
+                <span style="font-size:18px; font-weight:700; color:#1B3FA0; font-family:'Space Mono',monospace; line-height:1;">7</span>
+                <span style="font-size:12px; color:#AEADB8; font-family:'Space Mono',monospace;">/ 10 ativos</span>
+              </div>
+              <div style="height:2px; background:#ECEAE6; width:100%; max-width:80px;">
+                <div style="height:100%; width:70%; background:#1B3FA0;"></div>
+              </div>
+            </div>
+            <button style="height:44px; padding:0 18px; background:transparent; color:#0D0D15; border:1.5px solid #D5D4DA; font-family:'Space Grotesk',sans-serif; font-size:13px; font-weight:600; cursor:pointer; flex:none; letter-spacing:0.01em;">Limpar</button>
+            <button style="height:44px; padding:0 22px; background:#1B3FA0; color:#fff; border:none; font-family:'Space Grotesk',sans-serif; font-size:13px; font-weight:700; cursor:pointer; flex:none; letter-spacing:0.01em;">Continuar</button>
+          </div>
+          <!-- Home indicator -->
+          <div style="height:28px; display:flex; align-items:center; justify-content:center;">
+            <div style="width:120px; height:4px; background:#D5D4DA; border-radius:100px;"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- ══════════════════════════════════════
+         FRAME 3 — Limite atingido · 10/10
+    ══════════════════════════════════════ -->
+    <div style="flex:none;">
+      <div style="font-size:10px; font-weight:700; color:#1A6B42; letter-spacing:0.22em; text-transform:uppercase; margin-bottom:14px; font-family:'Space Mono',monospace;">03 — Completo · 10 / 10</div>
+
+      <div style="width:375px; height:812px; background:#F8F6F1; overflow:hidden; display:flex; flex-direction:column; box-shadow:0 20px 80px rgba(13,13,21,.28);">
+
+        <!-- Status bar -->
+        <div style="height:44px; background:#F8F6F1; display:flex; align-items:flex-end; justify-content:space-between; padding:0 24px 8px; flex:none;">
+          <span style="font-size:13px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace;">9:41</span>
+          <div style="display:flex; gap:5px; align-items:center;">
+            <svg width="17" height="12" viewBox="0 0 17 12" fill="#1D1C25">
+              <rect x="0" y="6" width="3" height="6" rx="0.5"></rect>
+              <rect x="4.5" y="4" width="3" height="8" rx="0.5"></rect>
+              <rect x="9" y="1.5" width="3" height="10.5" rx="0.5"></rect>
+              <rect x="13.5" y="0" width="3" height="12" rx="0.5" opacity="0.25"></rect>
+            </svg>
+            <svg width="16" height="11" viewBox="0 0 16 11" fill="none">
+              <path d="M1 3.5C4 .5 12 .5 15 3.5" stroke="#1D1C25" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M3 6C5.5 3.5 10.5 3.5 13 6" stroke="#1D1C25" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M5.5 8.5C7 7 9 7 10.5 8.5" stroke="#1D1C25" stroke-width="1.5" stroke-linecap="round"></path>
+              <circle cx="8" cy="10.5" r="1" fill="#1D1C25"></circle>
+            </svg>
+            <svg width="25" height="12" viewBox="0 0 25 12" fill="none">
+              <rect x="0.5" y="0.5" width="21" height="11" rx="2.5" stroke="#1D1C25" stroke-opacity="0.35"></rect>
+              <rect x="1.5" y="1.5" width="19" height="9" rx="1.5" fill="#1D1C25"></rect>
+              <path d="M23 4v4a2 2 0 0 0 0-4Z" fill="#1D1C25" opacity="0.4"></path>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Top app bar -->
+        <div style="height:52px; background:#F8F6F1; display:flex; align-items:center; justify-content:space-between; padding:0 8px; flex:none; border-bottom:1px solid #ECEAE6;">
+          <button style="width:44px; height:44px; background:none; border:none; display:flex; align-items:center; justify-content:center; cursor:pointer;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1D1C25" stroke-width="1.5" stroke-linecap="square">
+              <line x1="19" y1="12" x2="5" y2="12"></line>
+              <polyline points="10,17 5,12 10,7"></polyline>
+            </svg>
+          </button>
+          <span style="font-size:15px; font-weight:600; color:#0D0D15; letter-spacing:-0.01em;">Montar Carteira</span>
+          <button style="width:44px; height:44px; background:none; border:none; display:flex; align-items:center; justify-content:center; cursor:pointer;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#868596">
+              <circle cx="5" cy="12" r="1.75"></circle>
+              <circle cx="12" cy="12" r="1.75"></circle>
+              <circle cx="19" cy="12" r="1.75"></circle>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Scrollable content -->
+        <div style="flex:1; overflow-y:auto;">
+
+          <!-- Page header + progress — limit state -->
+          <div style="padding:24px 20px 16px;">
+            <h1 style="font-size:30px; font-weight:700; color:#0D0D15; letter-spacing:-0.025em; line-height:1.08; margin-bottom:6px;">Monte sua<br>carteira</h1>
+            <p style="font-size:14px; color:#626172; line-height:1.5; margin-bottom:20px;">Selecione até 10 ativos para o seu portfólio.</p>
+            <div style="display:flex; align-items:baseline; justify-content:space-between; margin-bottom:8px;">
+              <span style="font-size:10px; font-weight:700; color:#868596; letter-spacing:0.18em; text-transform:uppercase;">Ativos selecionados</span>
+              <div style="display:flex; align-items:baseline; gap:2px;">
+                <span style="font-size:17px; font-weight:700; color:#1A6B42; font-family:'Space Mono',monospace; line-height:1;">10</span>
+                <span style="font-size:12px; color:#AEADB8; font-family:'Space Mono',monospace;">&nbsp;/ 10</span>
+              </div>
+            </div>
+            <!-- Progress bar 100% green — estado de conclusão -->
+            <div style="height:3px; background:#ECEAE6;">
+              <div style="height:100%; width:100%; background:#1A6B42;"></div>
+            </div>
+          </div>
+
+          <!-- Suggested portfolios -->
+          <div style="padding:4px 20px 20px;">
+            <div style="font-size:9px; font-weight:700; color:#AEADB8; letter-spacing:0.22em; text-transform:uppercase; margin-bottom:12px;">Carteiras sugeridas</div>
+            <div style="display:flex; gap:10px; overflow-x:auto; padding-bottom:2px; margin:0 -20px; padding-left:20px; padding-right:20px;">
+              <div style="width:172px; flex:none; background:#0D0D15; display:flex; flex-direction:column; gap:10px; padding:16px; border-top:3px solid #F0C93A;">
+                <span style="font-size:8px; font-weight:700; color:#F0C93A; letter-spacing:0.25em; text-transform:uppercase; font-family:'Space Mono',monospace;">Renda · Dividendos</span>
+                <div style="font-size:15px; font-weight:700; color:#F8F6F1; line-height:1.15;">Carteira<br>Dividendos</div>
+                <div style="font-size:11px; color:#626172; line-height:1.55; flex:1;">Empresas com histórico sólido de proventos recorrentes.</div>
+                <button style="height:32px; padding:0 10px; background:transparent; color:#F8F6F1; border:1px solid #2F2E38; font-family:'Space Grotesk',sans-serif; font-size:11px; font-weight:600; cursor:pointer; text-align:left; letter-spacing:0.02em;">Usar esta carteira</button>
+              </div>
+              <div style="width:172px; flex:none; background:#1B3FA0; display:flex; flex-direction:column; gap:10px; padding:16px; border-top:3px solid #F0C93A;">
+                <span style="font-size:8px; font-weight:700; color:rgba(200,215,255,.85); letter-spacing:0.25em; text-transform:uppercase; font-family:'Space Mono',monospace;">Arrojada · Tech</span>
+                <div style="font-size:15px; font-weight:700; color:#F8F6F1; line-height:1.15;">Carteira<br>Crescimento</div>
+                <div style="font-size:11px; color:rgba(200,215,255,.6); line-height:1.55; flex:1;">Exposição a empresas com alto potencial de valorização.</div>
+                <button style="height:32px; padding:0 10px; background:transparent; color:#F8F6F1; border:1px solid rgba(255,255,255,.2); font-family:'Space Grotesk',sans-serif; font-size:11px; font-weight:600; cursor:pointer; letter-spacing:0.02em;">Usar esta carteira</button>
+              </div>
+              <div style="width:172px; flex:none; background:#A35A00; display:flex; flex-direction:column; gap:10px; padding:16px; border-top:3px solid #F0C93A;">
+                <span style="font-size:8px; font-weight:700; color:rgba(255,230,160,.8); letter-spacing:0.25em; text-transform:uppercase; font-family:'Space Mono',monospace;">Global · Dólar</span>
+                <div style="font-size:15px; font-weight:700; color:#F8F6F1; line-height:1.15;">Carteira<br>Internacional</div>
+                <div style="font-size:11px; color:rgba(255,230,160,.65); line-height:1.55; flex:1;">BDRs e ETFs globais para diversificação cambial.</div>
+                <button style="height:32px; padding:0 10px; background:transparent; color:#F8F6F1; border:1px solid rgba(255,255,255,.2); font-family:'Space Grotesk',sans-serif; font-size:11px; font-weight:600; cursor:pointer; letter-spacing:0.02em;">Usar esta carteira</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Search -->
+          <div style="padding:0 20px 0;">
+            <div style="height:52px; border:1.5px solid #D5D4DA; background:#fff; display:flex; align-items:center; gap:12px; padding:0 16px;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#AEADB8" stroke-width="1.5" stroke-linecap="square">
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="16.5" y1="16.5" x2="22" y2="22"></line>
+              </svg>
+              <span style="font-size:14px; color:#AEADB8; letter-spacing:0.01em;">Buscar ativo (ex: PETR4)</span>
+            </div>
+          </div>
+
+          <!-- Category header -->
+          <div style="display:flex; align-items:center; justify-content:space-between; padding:16px 20px 10px;">
+            <div style="display:flex; align-items:center; gap:8px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#868596" stroke-width="2" stroke-linecap="square">
+                <polyline points="6,9 12,15 18,9"></polyline>
+              </svg>
+              <span style="font-size:10px; font-weight:700; color:#626172; letter-spacing:0.2em; text-transform:uppercase;">Ações · Blue Chips</span>
+            </div>
+            <span style="font-size:11px; font-weight:700; color:#AEADB8; font-family:'Space Mono',monospace;">32</span>
+          </div>
+          <div style="height:1px; background:#ECEAE6; margin:0 20px;"></div>
+
+          <!-- PETR4 — CHECKED -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 17px 0 17px; height:64px; border-bottom:1px solid #ECEAE6; background:#FDFCF5; border-left:3px solid #F0C93A;">
+            <div style="width:22px; height:22px; background:#0D0D15; display:flex; align-items:center; justify-content:center; flex:none;">
+              <svg width="11" height="8" viewBox="0 0 11 8" fill="none">
+                <polyline points="1,4 4,7 10,1" stroke="#F0C93A" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"></polyline>
+              </svg>
+            </div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">PETR4</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Petrobras Petróleo</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 38,42</div>
+              <div style="font-size:12px; font-weight:700; color:#1A6B42; font-family:'Space Mono',monospace; line-height:1.25;">+1,27%</div>
+            </div>
+          </div>
+          <!-- PETR3 — CHECKED -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 17px 0 17px; height:64px; border-bottom:1px solid #ECEAE6; background:#FDFCF5; border-left:3px solid #F0C93A;">
+            <div style="width:22px; height:22px; background:#0D0D15; display:flex; align-items:center; justify-content:center; flex:none;">
+              <svg width="11" height="8" viewBox="0 0 11 8" fill="none">
+                <polyline points="1,4 4,7 10,1" stroke="#F0C93A" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"></polyline>
+              </svg>
+            </div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">PETR3</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Petrobras Petróleo</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 40,15</div>
+              <div style="font-size:12px; font-weight:700; color:#1A6B42; font-family:'Space Mono',monospace; line-height:1.25;">+1,10%</div>
+            </div>
+          </div>
+          <!-- VALE3 — CHECKED -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 17px 0 17px; height:64px; border-bottom:1px solid #ECEAE6; background:#FDFCF5; border-left:3px solid #F0C93A;">
+            <div style="width:22px; height:22px; background:#0D0D15; display:flex; align-items:center; justify-content:center; flex:none;">
+              <svg width="11" height="8" viewBox="0 0 11 8" fill="none">
+                <polyline points="1,4 4,7 10,1" stroke="#F0C93A" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"></polyline>
+              </svg>
+            </div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">VALE3</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Vale S.A.</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 61,80</div>
+              <div style="font-size:12px; font-weight:700; color:#CE3A2F; font-family:'Space Mono',monospace; line-height:1.25;">-0,45%</div>
+            </div>
+          </div>
+          <!-- ITUB4 — DISABLED (limit) -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 20px; height:64px; border-bottom:1px solid #ECEAE6; background:#fff; opacity:0.45;">
+            <div style="width:22px; height:22px; border:1.5px solid #D5D4DA; background:#ECEAE6; flex:none;"></div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">ITUB4</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Itaú Unibanco</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 33,27</div>
+              <div style="font-size:12px; font-weight:700; color:#1A6B42; font-family:'Space Mono',monospace; line-height:1.25;">+0,62%</div>
+            </div>
+          </div>
+          <!-- BBDC4 — DISABLED -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 20px; height:64px; border-bottom:1px solid #ECEAE6; background:#fff; opacity:0.45;">
+            <div style="width:22px; height:22px; border:1.5px solid #D5D4DA; background:#ECEAE6; flex:none;"></div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">BBDC4</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Bradesco</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 14,55</div>
+              <div style="font-size:12px; font-weight:700; color:#CE3A2F; font-family:'Space Mono',monospace; line-height:1.25;">-0,88%</div>
+            </div>
+          </div>
+          <!-- BBDC3 — DISABLED -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 20px; height:64px; border-bottom:1px solid #ECEAE6; background:#fff; opacity:0.45;">
+            <div style="width:22px; height:22px; border:1.5px solid #D5D4DA; background:#ECEAE6; flex:none;"></div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">BBDC3</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Bradesco</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 13,90</div>
+              <div style="font-size:12px; font-weight:700; color:#CE3A2F; font-family:'Space Mono',monospace; line-height:1.25;">-0,71%</div>
+            </div>
+          </div>
+          <!-- ABEV3 — DISABLED -->
+          <div style="display:flex; align-items:center; gap:14px; padding:0 20px; height:64px; border-bottom:1px solid #ECEAE6; background:#fff; opacity:0.45;">
+            <div style="width:22px; height:22px; border:1.5px solid #D5D4DA; background:#ECEAE6; flex:none;"></div>
+            <div style="flex:1; min-width:0;">
+              <div style="font-size:15px; font-weight:700; color:#0D0D15; line-height:1.25;">ABEV3</div>
+              <div style="font-size:12px; color:#868596; line-height:1.25;">Ambev S.A.</div>
+            </div>
+            <div style="text-align:right; flex:none;">
+              <div style="font-size:15px; font-weight:700; color:#1D1C25; font-family:'Space Mono',monospace; line-height:1.25;">R$ 12,74</div>
+              <div style="font-size:12px; font-weight:700; color:#1A6B42; font-family:'Space Mono',monospace; line-height:1.25;">+0,31%</div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bottom bar: state 3 — 10/10 completo -->
+        <div style="flex:none; background:#fff; border-top:2px solid #1A6B42; box-shadow:0 -2px 24px rgba(13,13,21,.1);">
+          <!-- Success banner -->
+          <div style="background:#F0FAF5; padding:8px 20px; display:flex; align-items:center; gap:8px; border-bottom:1px solid #A8D5BE;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="10" stroke="#1A6B42" stroke-width="1.5"></circle>
+              <polyline points="7,12 10,15 17,9" stroke="#1A6B42" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"></polyline>
+            </svg>
+            <span style="font-size:11px; font-weight:600; color:#0F4A2A;">Carteira completa · prossiga ou ajuste sua seleção.</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:10px; padding:14px 20px;">
+            <div style="flex:1; min-width:0;">
+              <div style="display:flex; align-items:baseline; gap:4px; margin-bottom:3px;">
+                <span style="font-size:18px; font-weight:700; color:#1A6B42; font-family:'Space Mono',monospace; line-height:1;">10</span>
+                <span style="font-size:12px; color:#AEADB8; font-family:'Space Mono',monospace;">/ 10 ativos</span>
+              </div>
+              <div style="height:2px; background:#ECEAE6; width:100%; max-width:80px;">
+                <div style="height:100%; width:100%; background:#1A6B42;"></div>
+              </div>
+            </div>
+            <button style="height:44px; padding:0 18px; background:transparent; color:#0D0D15; border:1.5px solid #D5D4DA; font-family:'Space Grotesk',sans-serif; font-size:13px; font-weight:600; cursor:pointer; flex:none; letter-spacing:0.01em;">Limpar</button>
+            <button style="height:44px; padding:0 22px; background:#1B3FA0; color:#fff; border:none; font-family:'Space Grotesk',sans-serif; font-size:13px; font-weight:700; cursor:pointer; flex:none; letter-spacing:0.01em;">Continuar</button>
+          </div>
+          <div style="height:24px; display:flex; align-items:center; justify-content:center;">
+            <div style="width:120px; height:4px; background:#D5D4DA; border-radius:100px;"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Annotation row -->
+  <div style="display:flex; gap:48px; margin-top:40px; padding-top:32px; border-top:1px solid #D5D4DA;">
+    <div style="display:flex; flex-direction:column; gap:6px;">
+      <div style="font-size:9px; font-weight:700; color:#AEADB8; letter-spacing:0.22em; text-transform:uppercase; font-family:'Space Mono',monospace; margin-bottom:4px;">Melhorias vs. Original</div>
+      <div style="display:flex; gap:8px; align-items:center;"><div style="width:3px; height:3px; background:#1B3FA0; flex:none;"></div><span style="font-size:12px; color:#626172;">Space Grotesk + Space Mono — tipografia DS completa</span></div>
+      <div style="display:flex; gap:8px; align-items:center;"><div style="width:3px; height:3px; background:#1B3FA0; flex:none;"></div><span style="font-size:12px; color:#626172;">Checkbox Bauhaus 22×22px — sem border-radius</span></div>
+      <div style="display:flex; gap:8px; align-items:center;"><div style="width:3px; height:3px; background:#1B3FA0; flex:none;"></div><span style="font-size:12px; color:#626172;">Barra de progresso linear codificada por cor</span></div>
+      <div style="display:flex; gap:8px; align-items:center;"><div style="width:3px; height:3px; background:#1B3FA0; flex:none;"></div><span style="font-size:12px; color:#626172;">Cards de portfólio em cores DS (N900, Azul, Âmbar)</span></div>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:6px;">
+      <div style="font-size:9px; font-weight:700; color:#AEADB8; letter-spacing:0.22em; text-transform:uppercase; font-family:'Space Mono',monospace; margin-bottom:4px;">Nielsen aplicado</div>
+      <div style="display:flex; gap:8px; align-items:center;"><div style="width:3px; height:3px; background:#CE3A2F; flex:none;"></div><span style="font-size:12px; color:#626172;">H1 Visibilidade — barra de progresso sempre visível</span></div>
+      <div style="display:flex; gap:8px; align-items:center;"><div style="width:3px; height:3px; background:#CE3A2F; flex:none;"></div><span style="font-size:12px; color:#626172;">H4 Consistência — verde = conclusão/sucesso, azul = progresso</span></div>
+      <div style="display:flex; gap:8px; align-items:center;"><div style="width:3px; height:3px; background:#CE3A2F; flex:none;"></div><span style="font-size:12px; color:#626172;">H5 Prevenção — rows desabilitadas impedem seleção além do limite</span></div>
+      <div style="display:flex; gap:8px; align-items:center;"><div style="width:3px; height:3px; background:#CE3A2F; flex:none;"></div><span style="font-size:12px; color:#626172;">H8 Minimalismo — ação central no yellow FAB</span></div>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:6px;">
+      <div style="font-size:9px; font-weight:700; color:#AEADB8; letter-spacing:0.22em; text-transform:uppercase; font-family:'Space Mono',monospace; margin-bottom:4px;">Tokens DS usados</div>
+      <div style="display:flex; gap:8px; align-items:center;"><div style="width:10px; height:10px; background:#F0C93A; flex:none;"></div><span style="font-size:12px; color:#626172;">--c-yellow · seleção, checkmark, progresso pleno</span></div>
+      <div style="display:flex; gap:8px; align-items:center;"><div style="width:10px; height:10px; background:#1B3FA0; flex:none;"></div><span style="font-size:12px; color:#626172;">--c-blue · progresso parcial, CTA principal</span></div>
+      <div style="display:flex; gap:8px; align-items:center;"><div style="width:10px; height:10px; background:#CE3A2F; flex:none;"></div><span style="font-size:12px; color:#626172;">--c-red · limite atingido, variações negativas</span></div>
+      <div style="display:flex; gap:8px; align-items:center;"><div style="width:10px; height:10px; background:#1A6B42; flex:none;"></div><span style="font-size:12px; color:#626172;">--c-success · variações positivas</span></div>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;: {&quot;width&quot;: 1440, &quot;height&quot;: 900}}">
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
